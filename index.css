@@ -1,0 +1,228 @@
+/* Section 0 */
+#sec0{
+    background-color: black;
+    color: white;
+    padding: 20px;
+    font-size: 25px;
+    /* display: inline; */
+    display: flexbox;
+}
+
+.asec0{
+    text-decoration: none;
+    color: white;
+}
+
+a:hover{
+    background-color: lightgray;
+    color: black;
+    cursor: pointer;
+}
+
+/* Section 1 */
+#cspsec1{
+    width: 1365px;
+    height: 500px;
+}
+
+#psec1{
+    background-color: black;
+    color: white;
+    font-style: italic;
+}
+
+/* Section 2 */
+#sec2{
+    margin-top: 20px;
+}
+
+#psec2{
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-size: 25px;
+}
+
+#pasec2{
+    text-align: center;
+    font-size: 20px;
+}
+
+#pbsec2{
+    text-align: center;
+    font-size: 20px;
+    font-style: italic;
+}
+
+#img0sec2{
+    height: 300px;
+    width: 650px;
+    margin-left: 350px;
+    margin-top: 5px;
+}
+
+#pcsec2,#pdsec2{
+    word-spacing: 5px;
+}
+
+#sasec2{
+    /* border: 2px solid black; */
+    width: 650px;
+    height: 200px;
+    margin-left: 350px;
+}
+
+#sbsec2{
+    /* border: 2px solid black; */
+    width: 650px;
+    height: 100px;
+    margin-left: 350px;
+    margin-top: 5px;
+}
+
+#pcsec2,#pdsec2{
+    margin-left: 350px;
+}
+
+#spansec2{
+    margin-left: 550px;
+    background-color: black;
+    color: white;
+    font-size: 25px;   
+}
+
+/* Section 3 */
+#p0sec3{
+    background-color: black;
+    color: white;
+    text-align: center;
+    letter-spacing: 3px;
+    word-spacing: 3px;
+    margin-left: 650px;
+    font-size: 25px;   
+}
+
+#navsec3{
+    /* border: 2px solid; */
+    margin-left: 350px;
+    margin-top: 5px;
+    width: 650px;
+    word-spacing: 100px;
+}
+
+#ar0sec3{
+    /* border: 2px solid; */
+    width: 300px;
+    margin-left: 350px;
+    width: 650px;
+}
+
+#mainspansec3{
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    margin-left: 625px;
+}
+
+.spansec3{
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    display: flexbox;
+    cursor: pointer;
+}
+
+#imgsec4{
+    height: 300px;
+    width: 650px;
+    margin-left: 350px;
+    margin-top: 10px;
+}
+
+/* Section 5 */
+#sec5{
+    margin-top: 30px;
+}
+
+#spansec5{
+    text-align: center;
+    background-color: black;
+    color: white;
+    word-spacing: 3px;
+    letter-spacing: 3px;
+    margin-left: 550px;
+    font-size: 25px;   
+}
+
+#p1sec5{
+    margin-left: 350px;
+    margin-top: 20px;
+}
+
+#imgsec5{
+    height: 300px;
+    width: 650px;
+    margin-left: 350px;
+}
+
+/* Section 6 */
+#sec6{
+    /* border: 2px solid; */
+    width: 650px;
+    margin-left: 350px;
+    margin-top: 10px;
+}
+
+#marksec6{
+    background-color: black;
+    color: white;
+}
+
+#p0sec6{
+    word-spacing: 3px;
+}
+
+/* Section 7 */
+#sec7{
+    /* border: 2px solid; */
+    width: 650px;
+    margin-left: 350px;
+    margin-top: 10px;
+}
+
+input{
+    font-size: 30px;
+    width: 650px;
+}
+
+button{
+    background-color: black;
+    color: white;
+    word-spacing: 2px;
+    font-size: 15px;
+}
+
+button:hover{
+    background-color: lightgrey;
+    color: black;
+    cursor: pointer;
+}
+
+/* Section 8 */
+#sec8{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 25px;
+}
+
+#asec8{
+    text-decoration: none;
+    color: black;
+}
+
+/* Section 9 */
+#sec9{
+    background-color: aquamarine;
+    text-align: center;
+    font-size: 20px;
+}
